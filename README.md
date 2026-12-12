@@ -1,4 +1,13 @@
 # JS-border-radius-hw-2
+
+## Four-Corner Border Radius Tool
+
+A border-radius exercise with separate inputs for the four corners and a CSS readout next to the preview.
+
+Use distinct values in the four inputs, then compare the preview and the shorthand order: top left, top right, bottom right, bottom left.
+
+**Project files:** [index.html](./index.html) · [script.js](./script.js) · [main.css](./main.css)
+
 this project are will usefull who started js and want to have practice on it 
 
 ![Image alt](https://github.com/AndyMagwayer/JS-border-radius-hw-2/blob/main/Screenshot%202023-09-09%20161934.png)
@@ -46,4 +55,3 @@ Thus, the website allows the user to change the radius, size, and color of the d
    - Добавляем обработчик события "input" для поля размера. При изменении значения поля, получаем новое значение размера и применяем его к элементу "box". Затем вызываем функцию updateCSSCode() для обновления кода CSS в блоке "css-code".
    - Добавляем обработчик события "input" для поля выбора цвета. При изменении значения поля, получаем новое значение цвета и применяем его к элементу "box". Затем вызываем функцию updateCSSCode() для обновления кода CSS в блоке "css-code".
    - Создаем функцию updateCSSCode(), которая обновляет код CSS в блоке "css-code" на основе текущих значений радиуса, размера и цвета. Формируется строка с CSS кодом, которая затем присваивается свойству textContent элемента "css-code".
-
