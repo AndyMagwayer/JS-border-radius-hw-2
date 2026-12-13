@@ -1,4 +1,20 @@
 # JS-border-radius-hw-2
+
+## Example: four different corners
+
+In [index.html](index.html), enter 4, 12, 24 and 36 in the order top-left, top-right, bottom-right, bottom-left. The preview updates as you type. [script.js](script.js) writes four individual longhand declarations to the CSS readout, not a shorthand string:
+
+```css
+#box {
+  border-top-left-radius: 4px;
+  border-top-right-radius: 12px;
+  border-bottom-right-radius: 24px;
+  border-bottom-left-radius: 36px;
+}
+```
+
+Copy the declarations to your own selector if it is not named `#box`.
+
 this project are will usefull who started js and want to have practice on it 
 
 ![Image alt](https://github.com/AndyMagwayer/JS-border-radius-hw-2/blob/main/Screenshot%202023-09-09%20161934.png)
