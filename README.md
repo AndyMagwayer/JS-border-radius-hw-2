@@ -47,3 +47,6 @@ Thus, the website allows the user to change the radius, size, and color of the d
    - Добавляем обработчик события "input" для поля выбора цвета. При изменении значения поля, получаем новое значение цвета и применяем его к элементу "box". Затем вызываем функцию updateCSSCode() для обновления кода CSS в блоке "css-code".
    - Создаем функцию updateCSSCode(), которая обновляет код CSS в блоке "css-code" на основе текущих значений радиуса, размера и цвета. Формируется строка с CSS кодом, которая затем присваивается свойству textContent элемента "css-code".
 
+## Large corners can differ from the requested pixels
+
+[script.js](script.js) writes each corner as a pixel value to the preview and output. Browsers can reduce effective corner radii when adjoining corners would overlap. Check the result with oversized values on one edge; do not assume the serialized declarations measure the rendered curve.
