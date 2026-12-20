@@ -47,3 +47,6 @@ Thus, the website allows the user to change the radius, size, and color of the d
    - Добавляем обработчик события "input" для поля выбора цвета. При изменении значения поля, получаем новое значение цвета и применяем его к элементу "box". Затем вызываем функцию updateCSSCode() для обновления кода CSS в блоке "css-code".
    - Создаем функцию updateCSSCode(), которая обновляет код CSS в блоке "css-code" на основе текущих значений радиуса, размера и цвета. Формируется строка с CSS кодом, которая затем присваивается свойству textContent элемента "css-code".
 
+## Check what happens when a radius is cleared
+
+[script.js](script.js) appends `px` to the raw value of every numeric field. Clearing a field produces just `px`, an invalid length, while the generated text still includes it. Decide whether a cleared field means zero or an error before synchronizing the preview and generated CSS.
