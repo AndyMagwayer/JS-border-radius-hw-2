@@ -47,3 +47,6 @@ Thus, the website allows the user to change the radius, size, and color of the d
    - Добавляем обработчик события "input" для поля выбора цвета. При изменении значения поля, получаем новое значение цвета и применяем его к элементу "box". Затем вызываем функцию updateCSSCode() для обновления кода CSS в блоке "css-code".
    - Создаем функцию updateCSSCode(), которая обновляет код CSS в блоке "css-code" на основе текущих значений радиуса, размера и цвета. Формируется строка с CSS кодом, которая затем присваивается свойству textContent элемента "css-code".
 
+## Copy the rule to the matching selector
+
+The output in [script.js](script.js) is a complete rule scoped to `#box`, not a free-standing declaration list. When moving the result into another page, change the selector or copy only the declarations. If it has no effect, check the target element’s matching selector before changing the corner values.
