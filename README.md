@@ -47,3 +47,7 @@ Thus, the website allows the user to change the radius, size, and color of the d
    - Добавляем обработчик события "input" для поля выбора цвета. При изменении значения поля, получаем новое значение цвета и применяем его к элементу "box". Затем вызываем функцию updateCSSCode() для обновления кода CSS в блоке "css-code".
    - Создаем функцию updateCSSCode(), которая обновляет код CSS в блоке "css-code" на основе текущих значений радиуса, размера и цвета. Формируется строка с CSS кодом, которая затем присваивается свойству textContent элемента "css-code".
 
+
+## Negative values are not valid corner lengths
+
+[index.html](index.html) declares four number inputs without a lower bound, and [script.js](script.js) passes the value directly into both preview and generated CSS. Try `-10` on one corner; the generated declaration can show a negative length even though CSS cannot use it as a radius. Validate non-negative values before update and serialization.
