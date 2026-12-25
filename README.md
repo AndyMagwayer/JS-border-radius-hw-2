@@ -47,3 +47,7 @@ Thus, the website allows the user to change the radius, size, and color of the d
    - Добавляем обработчик события "input" для поля выбора цвета. При изменении значения поля, получаем новое значение цвета и применяем его к элементу "box". Затем вызываем функцию updateCSSCode() для обновления кода CSS в блоке "css-code".
    - Создаем функцию updateCSSCode(), которая обновляет код CSS в блоке "css-code" на основе текущих значений радиуса, размера и цвета. Формируется строка с CSS кодом, которая затем присваивается свойству textContent элемента "css-code".
 
+
+## Control location below the preview
+
+[main.css](main.css) gives `.container` a full viewport height (`100vh`), while `.controls` and `.css-output` follow it as separate siblings in [index.html](index.html). On initial load the controls may therefore be below the fold even though the box renders. Scroll below the preview before diagnosing missing controls; if adapting the demo as an editor, make room for both the inputs and the box.
