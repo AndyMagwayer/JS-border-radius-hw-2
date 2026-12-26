@@ -47,3 +47,6 @@ Thus, the website allows the user to change the radius, size, and color of the d
    - Добавляем обработчик события "input" для поля выбора цвета. При изменении значения поля, получаем новое значение цвета и применяем его к элементу "box". Затем вызываем функцию updateCSSCode() для обновления кода CSS в блоке "css-code".
    - Создаем функцию updateCSSCode(), которая обновляет код CSS в блоке "css-code" на основе текущих значений радиуса, размера и цвета. Формируется строка с CSS кодом, которая затем присваивается свойству textContent элемента "css-code".
 
+## Validate fractional corner inputs consistently
+
+The four controls in [index.html](index.html) use `type="number"` without an explicit `step`, so their default step is 1. The script nevertheless passes raw values through to CSS. Enter a fractional value such as `12.5`: CSS permits a fractional pixel length while the native control may report `stepMismatch`. Decide whether the editor supports fractional radii and align the step and validation before using the generated rule.
