@@ -47,3 +47,6 @@ Thus, the website allows the user to change the radius, size, and color of the d
    - Добавляем обработчик события "input" для поля выбора цвета. При изменении значения поля, получаем новое значение цвета и применяем его к элементу "box". Затем вызываем функцию updateCSSCode() для обновления кода CSS в блоке "css-code".
    - Создаем функцию updateCSSCode(), которая обновляет код CSS в блоке "css-code" на основе текущих значений радиуса, размера и цвета. Формируется строка с CSS кодом, которая затем присваивается свойству textContent элемента "css-code".
 
+## Check the actual editor controls rather than the older description
+
+The current [index.html](index.html) defines **four number inputs**, all initially zero, and [script.js](script.js) produces four CSS corner-radius declarations. The earlier description above refers to a single radius slider plus size and color inputs; those controls are not present in this checkout. Use the four-corner version as the current interface reference.
