@@ -47,3 +47,6 @@ Thus, the website allows the user to change the radius, size, and color of the d
    - Добавляем обработчик события "input" для поля выбора цвета. При изменении значения поля, получаем новое значение цвета и применяем его к элементу "box". Затем вызываем функцию updateCSSCode() для обновления кода CSS в блоке "css-code".
    - Создаем функцию updateCSSCode(), которая обновляет код CSS в блоке "css-code" на основе текущих значений радиуса, размера и цвета. Формируется строка с CSS кодом, которая затем присваивается свойству textContent элемента "css-code".
 
+## Check the order when converting output to shorthand
+
+[script.js](script.js) serializes four individual radius declarations clockwise from top left. To copy an asymmetric result into a shorthand rule, keep that same order: for example, enter 10, 20, 30 and 40 in the four controls and compare the output with `border-radius: 10px 20px 30px 40px`. This checks that swapping the bottom corners will not go unnoticed.
