@@ -47,3 +47,6 @@ Thus, the website allows the user to change the radius, size, and color of the d
    - Добавляем обработчик события "input" для поля выбора цвета. При изменении значения поля, получаем новое значение цвета и применяем его к элементу "box". Затем вызываем функцию updateCSSCode() для обновления кода CSS в блоке "css-code".
    - Создаем функцию updateCSSCode(), которая обновляет код CSS в блоке "css-code" на основе текущих значений радиуса, размера и цвета. Формируется строка с CSS кодом, которая затем присваивается свойству textContent элемента "css-code".
 
+## Separate the radius preview from remote decorative imagery
+
+[main.css](main.css) loads a remote GIF as a fixed body background, while `#box` has its own size and fill. The radius editor does not require the wallpaper to update its CSS output. Test an offline preview of the four controls; if the background is unavailable, provide a local solid background rather than diagnosing it as a radius calculation failure.
