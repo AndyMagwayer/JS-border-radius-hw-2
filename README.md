@@ -47,3 +47,6 @@ Thus, the website allows the user to change the radius, size, and color of the d
    - Добавляем обработчик события "input" для поля выбора цвета. При изменении значения поля, получаем новое значение цвета и применяем его к элементу "box". Затем вызываем функцию updateCSSCode() для обновления кода CSS в блоке "css-code".
    - Создаем функцию updateCSSCode(), которая обновляет код CSS в блоке "css-code" на основе текущих значений радиуса, размера и цвета. Формируется строка с CSS кодом, которая затем присваивается свойству textContent элемента "css-code".
 
+## Keep the generated rule readable on small screens
+
+The readout is a `<pre id="css-code">` in [index.html](index.html). [script.js](script.js) writes a multi-line rule into it, and [main.css](main.css) adds 10px padding but no wrapping or dedicated horizontal scrolling. With large input values or enlarged text, a long property line can exceed a narrow viewport. When adapting the editor, preserve the line breaks and provide local scrolling or controlled wrapping on the readout, rather than forcing the entire page to scroll sideways.
